@@ -4,12 +4,12 @@ import ContextWrapper from './context/ContextWrapper';
 
 beforeEach(() => {
   localStorage.clear();
-  jest.useFakeTimers();
-  jest.setSystemTime(new Date(2026, 8, 13, 12));
+  vi.useFakeTimers();
+  vi.setSystemTime(new Date(2026, 8, 13, 12));
 });
 
 afterEach(() => {
-  jest.useRealTimers();
+  vi.useRealTimers();
 });
 
 const renderCalendar = () => render(<ContextWrapper><App /></ContextWrapper>);
